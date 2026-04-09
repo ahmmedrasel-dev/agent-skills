@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "laravel-architecture",
+    "name": "Laravel Architecture",
+    "path": "skills/laravel-architecture/SKILL.md"
+  },
+  {
+    "slug": "nextjs-architecture",
+    "name": "Next.js Architecture",
+    "path": "skills/nextjs-architecture/SKILL.md"
+  }
+]
